@@ -368,6 +368,22 @@
    "time": "19:00",
    "url": "https://goseawolves.com/calendar.aspx?game_id=8056&sport_id=7",
    "type": "sports"
+  },
+  {
+   "venue": "49th State Brewing",
+   "title": "7th Annual Holiday Market",
+   "date": "2026-11-28",
+   "time": "12:00",
+   "url": "https://www.eventbrite.com/e/gingerbread-house-party-2026-tickets-2003431591822?aff=oddtdtcreator&amp;keep_tld=true#organizer-card",
+   "type": "concert"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Women's Basketball vs Benedictine Mesa",
+   "date": "2026-11-28",
+   "time": "17:00",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8057&sport_id=7",
+   "type": "sports"
   }
  ]
 }
