@@ -416,6 +416,22 @@
    "time": "18:00:00",
    "url": "https://goseawolves.com/sports/mens-ice-hockey/schedule",
    "type": "sports"
+  },
+  {
+   "venue": "Bear Tooth Theatrepub",
+   "title": "Jams For Fams Pajama Jam",
+   "date": "2026-12-06",
+   "time": "11:00",
+   "url": "https://www.eventbrite.com/e/jams-for-fams-pajama-jam-tickets-2002095027121",
+   "type": "concert"
+  },
+  {
+   "venue": "49th State Brewing",
+   "title": "Gingerbread House Party 2026",
+   "date": "2026-12-06",
+   "time": "12:00",
+   "url": "https://www.eventbrite.com/e/gingerbread-house-party-2026-tickets-2003431591822?aff=oddtdtcreator&amp;keep_tld=true#organizer-card",
+   "type": "concert"
   }
  ]
 }
