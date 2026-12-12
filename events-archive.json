@@ -446,6 +446,45 @@
     "checked": "2026-12-09T02:48:39.702Z",
     "from": 25.25
    }
+  },
+  {
+   "venue": "Bear Tooth Theatrepub",
+   "title": "Vitamin Come(D)y: Shane Torres",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://www.eventbrite.com/e/vitamin-comedy-shane-torres-tickets-1999063506762",
+   "type": "concert"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Men's Basketball vs Sul Ross State",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8100&sport_id=2",
+   "type": "sports"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "Alaska Anchorage Seawolves Mens Basketball vs. Sul Ross State Lobos Mens Basketball",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://thealaskaairlinescenter.com/events-tickets/calendar/"
+  },
+  {
+   "venue": "Avis Alaska Sports Complex",
+   "title": "University of Alaska Anchorage Seawolves Hockey vs. LIU Sharks Mens Ice Hockey",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://goseawolves.com/sports/mens-ice-hockey/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Atwood Concert Hall",
+   "title": "Celtic Woman",
+   "date": "2026-12-11",
+   "time": "19:30:00",
+   "url": "https://www.alaskapac.org",
+   "type": "concert"
   }
  ]
 }
