@@ -485,6 +485,45 @@
    "time": "19:30:00",
    "url": "https://www.alaskapac.org",
    "type": "concert"
+  },
+  {
+   "venue": "Atwood Concert Hall",
+   "title": "Celtic Woman",
+   "date": "2026-12-12",
+   "time": "14:00:00",
+   "url": "https://www.alaskapac.org",
+   "type": "concert"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "UAA Men's Basketball vs Sul Ross State",
+   "date": "2026-12-12",
+   "time": "15:00",
+   "url": "https://goseawolves.com/calendar.aspx?game_id=8101&sport_id=2",
+   "type": "sports"
+  },
+  {
+   "venue": "Alaska Airlines Center",
+   "title": "Alaska Anchorage Seawolves Mens Basketball vs. Sul Ross State Lobos Mens Basketball",
+   "date": "2026-12-12",
+   "time": "15:00:00",
+   "url": "https://thealaskaairlinescenter.com/events-tickets/calendar/"
+  },
+  {
+   "venue": "Avis Alaska Sports Complex",
+   "title": "University of Alaska Anchorage Seawolves Hockey vs. LIU Sharks Mens Ice Hockey",
+   "date": "2026-12-12",
+   "time": "17:00:00",
+   "url": "https://goseawolves.com/sports/mens-ice-hockey/schedule",
+   "type": "sports"
+  },
+  {
+   "venue": "Atwood Concert Hall",
+   "title": "Celtic Woman",
+   "date": "2026-12-12",
+   "time": "19:30:00",
+   "url": "https://www.alaskapac.org",
+   "type": "concert"
   }
  ]
 }
