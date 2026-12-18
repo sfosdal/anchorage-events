@@ -556,6 +556,20 @@
    "time": "18:00",
    "url": "https://goseawolves.com/calendar.aspx?game_id=8061&sport_id=7",
    "type": "sports"
+  },
+  {
+   "venue": "Egan Center",
+   "title": "Thursday Night Fights:Boxing",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/thursday-night-fightsboxing-anchorage-alaska-12-17-2026/event/0F006523B42BAE7B",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:22:15.217Z",
+    "from": 25.25
+   }
   }
  ]
 }
